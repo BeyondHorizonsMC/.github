@@ -13,9 +13,9 @@
   <use href="#spark" transform="translate(262 28) scale(.45)"><animate attributeName="opacity" values=".3;1;.3" dur="3s" repeatCount="indefinite"/></use>
   <use href="#spark" transform="translate(360 118) scale(.35)"><animate attributeName="opacity" values=".3;1;.3" dur="3s" begin="1.5s" repeatCount="indefinite"/></use>
   <rect x="24" y="26" width="175" height="24" rx="12" fill="#000" fill-opacity=".22"/>
-  <text x="35" y="43" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#fff">ORIGINAL SLIMEFUN</text>
+  <text x="35" y="43" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#fff">RELAXED SLIMEFUN</text>
   <text x="24" y="92" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#fff">Origins</text>
-  <text x="24" y="138" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16" fill="#fff" opacity=".92">Survival supercharged with</text>
+  <text x="24" y="138" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16" fill="#fff" opacity=".92">Survival at your own pace, with</text>
   <text x="24" y="162" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16" fill="#fff" opacity=".92">25+ Slimefun addons</text>
   <rect x="24" y="182" width="46" height="4" rx="2" fill="#fff" opacity=".7"/>
 </svg>

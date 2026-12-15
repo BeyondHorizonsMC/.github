@@ -1,136 +1,84 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/BeyondHorizonsMC/.github/main/assets/banner.svg" alt="Beyond Horizons: Frontier, Isles of Vale, Origins" width="100%"/>
+<img src="https://raw.githubusercontent.com/BeyondHorizonsMC/.github/main/assets/banner.svg" alt="Beyond Horizons: Frontier and Origins" width="100%"/>
 
-<br/>
+<a href="https://beyondhorizonsmc.com">Website</a> |
+<a href="https://beyondhorizonsmc.com/play">How to join</a> |
+<a href="https://beyondhorizonsmc.com/worlds">Worlds</a> |
+<a href="https://beyondhorizonsmc.com/wiki">Wiki</a> |
+<a href="https://beyondhorizonsmc.com/news">News</a> |
+<a href="https://beyondhorizonsmc.com/roadmap">Roadmap</a> |
+<a href="https://store.beyondhorizonsmc.com">Store</a>
 
-<a href="https://beyondhorizonsmc.com/play"><img src="https://img.shields.io/badge/▶_Play_now-8A5CC9?style=for-the-badge" alt="Play now"/></a>
-<a href="https://discord.gg/cTpNHJTZZ3"><img src="https://img.shields.io/discord/956303420497752154?style=for-the-badge&logo=discord&logoColor=white&label=Discord&color=5865F2" alt="Discord"/></a>
-<a href="https://store.beyondhorizonsmc.com"><img src="https://img.shields.io/badge/Store-F7C948?style=for-the-badge&logo=shopify&logoColor=black" alt="Store"/></a>
-<a href="https://beyondhorizonsmc.com"><img src="https://img.shields.io/badge/Website-2B2350?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+**A Minecraft network built around modern Slimefun, with cross-play for Java and Bedrock.**
 
-### Explore beyond the horizons.
-
-Three unique worlds on one network, with cross-play for Java and Bedrock.
-
-<table>
-  <tr>
-    <td align="center">
-      <sub>SERVER ADDRESS</sub><br/>
-      <code>play.beyondhorizonsmc.com</code>
-    </td>
-    <td align="center">
-      <sub>JAVA</sub><br/>
-      <img src="https://img.shields.io/badge/1.20.x_–_26.x-4FB7C9?style=flat-square&logo=minecraft&logoColor=white" alt="Java 1.20.x to 26.x"/>
-    </td>
-    <td align="center">
-      <sub>BEDROCK</sub><br/>
-      <img src="https://img.shields.io/badge/1.20+_·_port_19132-8A5CC9?style=flat-square" alt="Bedrock 1.20+, port 19132"/>
-    </td>
-  </tr>
-</table>
+<a href="https://discord.gg/cTpNHJTZZ3"><img src="https://img.shields.io/discord/956303420497752154?style=flat-square&logo=discord&logoColor=white&label=Discord&labelColor=1c1340&color=8a5cc9" alt="Discord members online"/></a>
+<img src="https://img.shields.io/badge/Java%20%26%20Bedrock-1.21%20to%2026.4-4a6fd0?style=flat-square&labelColor=1c1340" alt="Java and Bedrock 1.21 to 26.4"/>
+<img src="https://img.shields.io/badge/Mods%20needed-none-3fc1c9?style=flat-square&labelColor=1c1340" alt="No mods needed"/>
+<img src="https://img.shields.io/badge/Since-2015-f2a93b?style=flat-square&labelColor=1c1340" alt="Since 2015"/>
 
 </div>
 
-<br/>
+## What is Beyond Horizons?
 
-## 🌍 &nbsp;Choose your world
+Beyond Horizons is a free-to-play Minecraft network that has been running since 2015. It has two survival worlds, both built around Slimefun, which adds machines, automation, new materials and even space travel to the game without any mods.
 
-Every world is its own server, with its own progression and economy.
+We write our own plugins, maintain our own builds of the ones we use, and built our website and Discord bot in-house.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/BeyondHorizonsMC/.github/main/assets/card-frontier.svg" alt="Frontier" width="100%"/>
-      <br/>
-      📜 Ascension questline: 50 quests in 5 chapters<br/>
-      🧱 Chunk claims with per-chunk mob spawning<br/>
-      🪦 Graves instead of keep inventory<br/>
-      ⚔️ mcMMO and 72 custom enchantments<br/>
-      🛒 Rebuilt shop with every 26.3 block
-    </td>
-    <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/BeyondHorizonsMC/.github/main/assets/card-vale.svg" alt="Isles of Vale" width="100%"/>
-      <br/>
-      🏆 400+ quests and rewarding progression<br/>
-      📈 Skills, jobs, levels and leaderboards<br/>
-      ⛏️ Minions, ore generators and spawners<br/>
-      🗡️ Dungeons, custom items and enchants<br/>
-      💰 Auctions, player shops and trading
-    </td>
-    <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/BeyondHorizonsMC/.github/main/assets/card-origins.svg" alt="Origins" width="100%"/>
-      <br/>
-      🌲 Long-term survival world<br/>
-      🧪 Slimefun with 25+ addons<br/>
-      ⚙️ Automation, machines and technology<br/>
-      📊 Jobs and mcMMO progression<br/>
-      🏪 Player-driven economy and shops
-    </td>
-  </tr>
-</table>
+## Play
 
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="160"><h2>11 years</h2><sub>of Beyond Horizons</sub></td>
-    <td align="center" width="160"><h2>3</h2><sub>connected game modes</sub></td>
-    <td align="center" width="160"><h2>11</h2><sub>staff looking after you</sub></td>
-    <td align="center" width="160"><h2>Java + Bedrock</h2><sub>cross-play on one network</sub></td>
-  </tr>
-</table>
-</div>
+| Edition | Address | Port | Versions |
+|---|---|---|---|
+| **Java** | `play.beyondhorizonsmc.com` | Default | 1.21 to 26.4 |
+| **Bedrock** | `play.beyondhorizonsmc.com` | `19132` | 1.21 to 26.4 |
 
-## 🛠️ &nbsp;What we build
+New here? The [joining guide](https://beyondhorizonsmc.com/play) covers every step.
 
-Everything running on the three worlds is written by our team or is a fork we maintain, kept current with the latest Minecraft release.
+## Choose your world
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🧪 Slimefun</h3>
-      Slimefun 4, 30+ addons we maintain for Frontier and Origins, and new addons of our own: <b>Hydraulics</b>, <b>Sentinel</b> and <b>Alembic</b>.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏝️ Skyblock</h3>
-      Our own forks of the island, minion, vault, pet and quest plugins that power Isles of Vale.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧱 Gameplay systems</h3>
-      Chunk claims, rankups, graves, tab and HUD, built to feel the same on every world.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛰️ Network</h3>
-      Cross-server utilities, diagnostics, live maps and a Discord bot that connects the community to the game.
-    </td>
+    <td width="50%"><a href="https://beyondhorizonsmc.com/worlds/frontier"><img src="https://raw.githubusercontent.com/BeyondHorizonsMC/.github/main/assets/card-frontier.svg" alt="Frontier" width="100%"/></a></td>
+    <td width="50%"><a href="https://beyondhorizonsmc.com/worlds/origins"><img src="https://raw.githubusercontent.com/BeyondHorizonsMC/.github/main/assets/card-origins.svg" alt="Origins" width="100%"/></a></td>
   </tr>
 </table>
+
+| | Frontier | Origins |
+|---|---|---|
+| **Best for** | Adventure and structured progression | Relaxed building and automation |
+| **When you die** | Your items wait in a grave | You keep your inventory |
+| **Goals** | Ascension questline: 50 quests in 5 chapters | Quests and daily rewards at your own pace |
+| **Land** | Chunk claims with per-chunk mob spawning | Land claims with anti-grief protection |
+| **Trading** | Rebuilt shop with every 26.3 block | Player shops and the Auction House |
+| **Skills** | mcMMO and 72 custom enchantments | Jobs and mcMMO |
+| **Stands out for** | Space travel with Galactifun | Player trading and 25+ Slimefun addons |
+
+## What we build
+
+| Area | What it covers |
+|---|---|
+| **Slimefun** | Our own build of Slimefun 4 and more than 30 addons, all documented on the [wiki](https://beyondhorizonsmc.com/wiki). Three addons are our own: **Hydraulics**, **Sentinel** and **Alembic** |
+| **Gameplay** | Land claims and Kingdoms, farming, warps, rank progression and the tab list |
+| **Network** | Cross-server tools, the [update map](https://beyondhorizonsmc.com/updates), the website and the Discord bot |
 
 > [!NOTE]
-> Our repositories are private and developed by the Beyond Horizons team. Interested in working with us? Reach out in [Discord](https://discord.gg/cTpNHJTZZ3).
+> Our repositories are private and developed by the Beyond Horizons team. Interested in working with us? Reach out on [Discord](https://discord.gg/cTpNHJTZZ3).
 
-## 💬 &nbsp;Get in touch
+## Community and support
 
-| | |
-|:---:|---|
-| 🎮 | **Play:** [how to join](https://beyondhorizonsmc.com/play) any of our three worlds |
-| 🗳️ | **Support us for free:** [vote daily](https://beyondhorizonsmc.com/vote) for keys and rewards |
-| 🐛 | **Need help?** Visit [support](https://beyondhorizonsmc.com/support) or ask in [Discord](https://discord.gg/cTpNHJTZZ3) |
-| 📧 | **Business & partnerships:** [admin@beyondhorizonsmc.com](mailto:admin@beyondhorizonsmc.com) |
-
-<br/>
+- **Get help:** visit the [support page](https://beyondhorizonsmc.com/support) or ask on [Discord](https://discord.gg/cTpNHJTZZ3).
+- **Support us for free:** [vote daily](https://beyondhorizonsmc.com/vote) for keys and rewards.
+- **Follow along:** read the [news](https://beyondhorizonsmc.com/news) and the [roadmap](https://beyondhorizonsmc.com/roadmap).
+- **Business and partnerships:** [admin@beyondhorizonsmc.com](mailto:admin@beyondhorizonsmc.com).
 
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/175546465?v=4&s=160" alt="Beyond Horizons logo" width="80"/>
+<a href="https://youtube.com/@beyondhorizonsmc">YouTube</a> |
+<a href="https://instagram.com/beyondhorizons">Instagram</a> |
+<a href="https://tiktok.com/@beyondhorizonsmc">TikTok</a> |
+<a href="https://beyondhorizonsmc.com/rules">Rules</a>
 
-<a href="https://youtube.com/@beyondhorizonsmc"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"/></a>
-<a href="https://instagram.com/beyondhorizons"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://tiktok.com/@beyondhorizonsmc"><img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok"/></a>
-
-<sub>Built by the Beyond Horizons team, for the Beyond Horizons community · since 2015</sub>
+<sub>Built by the Beyond Horizons team, for the Beyond Horizons community. Not affiliated with Mojang or Microsoft.</sub>
 
 <img src="https://raw.githubusercontent.com/BeyondHorizonsMC/.github/main/assets/footer.svg" alt="" width="100%"/>
 
