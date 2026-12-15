@@ -154,9 +154,9 @@
     <path d="M226 256 h12 l3 16 h-18z"/>
     <path d="M238 258 l14 -20" stroke="#0b0a16" stroke-width="4" stroke-linecap="round"/>
   </g>
-  <rect x="450" y="64" width="300" height="32" rx="16" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".3"/>
+  <rect x="430" y="64" width="340" height="32" rx="16" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".3"/>
   <text x="600" y="85" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#fff">MINECRAFT NETWORK · SINCE 2015</text>
   <text x="600" y="170" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="58" font-weight="800" letter-spacing="8" fill="url(#title)" filter="url(#glow)">BEYOND HORIZONS</text>
-  <text x="600" y="212" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="21" font-weight="600" letter-spacing="3" fill="#e9e4ff" opacity=".95">Frontier   ✦   Isles of Vale   ✦   Origins</text>
+  <text x="600" y="212" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="21" font-weight="600" letter-spacing="3" fill="#e9e4ff" opacity=".95">Frontier   ✦   Origins</text>
   </g>
 </svg>
